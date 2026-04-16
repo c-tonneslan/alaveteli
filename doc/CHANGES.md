@@ -2,6 +2,8 @@
 
 ## Highlighted Features
 
+* Use Regexp rule when anonymising users to catch common name variants (Gareth
+  Rees)
 * Remove "Previously known as" from profile pages due to performance issues
   (Gareth Rees)
 * Only allow Citations to be added for external URLs (Gareth Rees)
