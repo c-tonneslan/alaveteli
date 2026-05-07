@@ -38,6 +38,7 @@
 * Drop support for Ruby 3.3 (Graeme Porteous)
 * Drop support for Ruby 3.2 (Graeme Porteous)
 * Block various action links via robots.txt (Laurent Savaete)
+* Cache total requests count on the front page for 1 hour (Chris Mytton)
 
 ## Upgrade Notes
 
