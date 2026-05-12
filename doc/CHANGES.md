@@ -2,6 +2,7 @@
 
 ## Highlighted Features
 
+* Fix indexing of multiple filetype values (Gareth Rees)
 * Render public body category notes (Gareth Rees)
 * Prevent external search indexing of password change form (Gareth Rees)
 * Allow customisation of text masks (Gareth Rees)
