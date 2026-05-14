@@ -2,6 +2,8 @@
 
 ## Highlighted Features
 
+* Improve search indexing of Microsoft Office, RTF and CSV attachments (Gareth
+  Rees)
 * Prevent banned users replying through the response upload form (Gareth Rees)
 * Allow censor rules to ignore diacritics (Gareth Rees)
 * Allow censor rules to be case insensitive (Gareth Rees)
