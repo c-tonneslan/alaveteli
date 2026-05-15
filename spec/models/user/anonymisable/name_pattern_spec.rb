@@ -143,6 +143,11 @@ RSpec.describe User::Anonymisable::NamePattern do
       let(:name) { 'John Ångström' }
       it { is_expected.to eq('Å') }
     end
+
+    context 'with a single character surname' do
+      let(:name) { 'Cédric O' }
+      it { is_expected.to eq('O') }
+    end
   end
 
   describe '#to_h' do
